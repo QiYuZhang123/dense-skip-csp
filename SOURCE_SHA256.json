@@ -1,0 +1,48 @@
+{
+  "final_chinese_manuscript": "DenseSkipCSP_r13f_表号与排版修订版.docx",
+  "copied_core_files": {
+    "aligned_models.py": {
+      "source": "02_代码与实验/aligned_models.py",
+      "sha256": "8f3683f53072b11ffa2c05a384ff5d69f3fb2b9ef2038e0128a646d24a3f28a2"
+    },
+    "csp_dense_models.py": {
+      "source": "02_代码与实验/csp_dense_models.py",
+      "sha256": "e1666f43d3b061f5fea52d2f38944ece8fc6ed87d9800e0cb7344a196ecce76b"
+    },
+    "train_aligned_image100.py": {
+      "source": "02_代码与实验/train_aligned_image100.py",
+      "sha256": "7a63aee2a8146125a4cee63400e853dcb30fed448c50bfd99c25db105473d5db"
+    },
+    "train_csp_dense.py": {
+      "source": "02_代码与实验/train_csp_dense.py",
+      "sha256": "1ac41356dcf49f97515fdb622c6e0cff324a75edf6c2d71d71575a3fe6c6981b"
+    }
+  },
+  "split": {
+    "original_manifest_sha256": "cc507a69efe6c123486ad0c758b69cc7eae914319e1c360792f78504bf9d7364",
+    "public_tsv_sha256": "b3f78ce45e4012686e26e3df524dc79dd1fe6bf2b4f83e1f0d6a11c7adc445b7",
+    "rows": 128256,
+    "counts": {
+      "train": 115426,
+      "val": 6415,
+      "eval_final": 6415
+    },
+    "outside_pool_tsv_sha256": "d778205387a4eeaab3867761eaae405867d0a490d006e881bdffe1cdaf064141",
+    "outside_pool_rows": 4871
+  },
+  "package_files": {
+    ".gitignore": "3d3e7062d260e3a0f9d27e25bbffed777f869a752382f85555bddb48410169a4",
+    "aligned_models.py": "8f3683f53072b11ffa2c05a384ff5d69f3fb2b9ef2038e0128a646d24a3f28a2",
+    "csp_dense_models.py": "e1666f43d3b061f5fea52d2f38944ece8fc6ed87d9800e0cb7344a196ecce76b",
+    "data/classes.txt": "ac9479844e7c2f456a99b2e7e93eabbc9a143bdc3b2633342461b7ed4401ba54",
+    "data/confirmatory_split.tsv": "b3f78ce45e4012686e26e3df524dc79dd1fe6bf2b4f83e1f0d6a11c7adc445b7",
+    "data/outside_pool_val.tsv": "d778205387a4eeaab3867761eaae405867d0a490d006e881bdffe1cdaf064141",
+    "evaluate.py": "e3c566847e9652a4c02740a4dfcaa2bf09b2390f6cb00a23f0dce35212f51cbb",
+    "prepare_split.py": "685cb12e48fd375500331a86f451a8ce7c2ff4a184dbe9de97520830f4bbbffd",
+    "README.md": "31c06d4dd32a9dd7d5a13fa00907507832b29b49fd72be40a1a326d0d3d0fe70",
+    "requirements.txt": "d61815cc662584b253345c31aee9787672823686e923fb99a007af1e8a5175a5",
+    "summarize_pairs.py": "cb4d8909815677625e474cf0a76bed6141361fc2641c0cb40ffd546a7fe444f8",
+    "train_aligned_image100.py": "7a63aee2a8146125a4cee63400e853dcb30fed448c50bfd99c25db105473d5db",
+    "train_csp_dense.py": "1ac41356dcf49f97515fdb622c6e0cff324a75edf6c2d71d71575a3fe6c6981b"
+  }
+}
